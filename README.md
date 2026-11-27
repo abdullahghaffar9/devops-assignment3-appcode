@@ -1,6 +1,8 @@
 # Inspired Analyst
 
-Production web application built with Next.js.
+Inspired Analyst is a full-stack portfolio and financial-analysis web application built with Next.js. It combines a responsive React interface with server-side routes and integrations for database-backed content, financial data, payments, file storage, and team management.
+
+The repository includes the application source, database migration utilities, deployment configuration, Docker support, and Jenkins pipeline files.
 
 ## Current Architecture
 
@@ -8,6 +10,17 @@ The app  runs as a Node.js/Next.js service:
 - Frontend and API routes are implemented in Next.js
 - Runtime is Node.js (see `npm run start`)
 - Data services are handled through the project scripts and current backend integrations in this repo
+
+## Main Areas
+
+- Portfolio and market-data dashboard
+- Bootcamp and plan content
+- Team and admin interfaces
+- Stripe payment-related functionality
+- AWS S3 storage integration
+- MongoDB and PostgreSQL migration scripts
+- Database backup and restore utilities
+- Docker and Jenkins deployment configuration
 
 ## Tech Stack
 
